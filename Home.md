@@ -14,4 +14,4 @@ Welcome to the BeaconsAndroidApp wiki!
 
 ["Android" example link](https://www.youtube.com/watch?v=sqO3wMj1kEE)
 
-["iOS SDK and documentation](https://github.com/Seekcy/SeekcyBeacon_SDK_IOS)
+[iOS SDK and documentation](https://github.com/Seekcy/SeekcyBeacon_SDK_IOS)
